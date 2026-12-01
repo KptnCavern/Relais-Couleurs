@@ -1,18 +1,7 @@
-RELAIS COULEURS - V1.1 - POUR GITHUB PAGES SUR SOUS-DOMAINE
+LE VOYAGE DE SHIRORI - LES CHEMINS DE LUMIERE - SITE V1.3
 
-URL attendue : https://relais-couleurs.kptncorp.fr/
-
-1. Uploadez les fichiers de CE ZIP a la racine du depot publie par GitHub Pages (index.html, style.css, assets/, fr/, en/).
-2. Dans GitHub > Settings > Pages > Custom domain, renseignez relais-couleurs.kptncorp.fr.
-3. Chez OVH : CNAME relais-couleurs -> VOTRE-PSEUDO.github.io.
-4. Activez Enforce HTTPS une fois le certificat cree.
-5. Testez ces URLs :
-   https://relais-couleurs.kptncorp.fr/fr/
-   https://relais-couleurs.kptncorp.fr/style.css
-   https://relais-couleurs.kptncorp.fr/assets/shirori.webp
-   https://relais-couleurs.kptncorp.fr/app-ads.txt
-6. Google Play : site du developpeur = https://relais-couleurs.kptncorp.fr/ ; politique = https://relais-couleurs.kptncorp.fr/fr/confidentialite.html
-7. Le fichier app-ads.txt doit afficher une ligne de texte brut et etre accessible sur le domaine annonce dans Google Play.
-
-ATTENTION : Confidentialite FR et EN encore a relire/completer avec votre identite d'editeur et les SDK reellement deployes.
-Si vous utilisez un domaine principal ou un chemin /relais-couleurs/ au lieu de ce sous-domaine, adaptez les URLs.
+Domaine conserve : https://relais-couleurs.kptncorp.fr/
+Copier les fichiers a la racine du depot GitHub Pages existant, sans modifier CNAME, .nojekyll ni app-ads.txt. Commit et push via votre outil habituel.
+Tester /fr/, /en/, /fr/confidentialite.html, /en/privacy.html, /app-ads.txt.
+Le domaine et les URLs de confidentialite restent identiques. La disponibilite Google Play n'est pas annoncee comme publique.
+Politique de confidentialite : le changement de nom ne constitue pas une validation des pratiques. Le document reste preparatoire.
